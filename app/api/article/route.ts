@@ -1,6 +1,18 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { generateArticles } from '@/app/lib/articleData';
 
+// CORS headers for allowing all origins
+const corsHeaders = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+};
+
+// Handle OPTIONS request for CORS preflight
+export async function OPTIONS() {
+  return NextResponse.json({}, { headers: corsHeaders });
+}
+
 // GET /api/article - Return list of articles with pagination
 export async function GET(request: NextRequest) {
   try {
@@ -21,11 +33,17 @@ export async function GET(request: NextRequest) {
     const articles = generateArticles(validLimit, offset);
     
     // Return articles with pagination metadata
-    return NextResponse.json(articles, { status: 200 });
+    return NextResponse.json(articles, {
+      status: 200,
+      headers: corsHeaders,
+    });
   } catch (error) {
     return NextResponse.json(
       { error: 'Failed to fetch articles' },
-      { status: 500 }
+      {
+        status: 500,
+        headers: corsHeaders,
+      }
     );
   }
 }

@@ -19,10 +19,65 @@ export default function Home() {
     <div className="min-h-screen bg-gray-50">
       <div className="bg-white border-b border-gray-300">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <h1 className="text-3xl font-bold text-gray-900">Articles API</h1>
+          <h1 className="text-3xl font-bold text-gray-900">PUBLIC FREE APIS</h1>
           <p className="text-base text-gray-600 mt-2">
-            Public API endpoints for fetching articles
+            Public API endpoints for your frontend projects, No CORS issue
           </p>
+          <div className="mt-4 pt-4 border-t border-gray-200">
+            <p className="text-sm text-gray-600 mb-2">
+              Created by{' '}
+              <a
+                href="https://amiit.fyi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-gray-900 hover:text-blue-600 transition-colors"
+              >
+                Amit Patil
+              </a>
+            </p>
+            <div className="flex flex-wrap items-center gap-4 text-sm">
+              <a
+                href="https://amiit.fyi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-blue-600 transition-colors"
+              >
+                🌐 Website
+              </a>
+              <a
+                href="https://github.com/Amitpatil215/free-public-api"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-blue-600 transition-colors"
+              >
+                💻 GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/in/amitgpatil215/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-blue-600 transition-colors"
+              >
+                💼 LinkedIn
+              </a>
+              <a
+                href="https://x.com/amiit_fyi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-blue-600 transition-colors"
+              >
+                🐦 X (Twitter)
+              </a>
+              <a
+                href="https://www.youtube.com/@AmitPatill"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-blue-600 transition-colors"
+              >
+                📺 YouTube
+              </a>
+            </div>
+          </div>
         </div>
       </div>
 
